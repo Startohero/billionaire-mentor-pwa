@@ -1,0 +1,60 @@
+{
+  "id": "./?source=pwa",
+  "name": "Billionaire Mentor — Gia Sư Tỷ Phú (12+)",
+  "short_name": "BillionaireMentor",
+  "description": "English Tactical Mindset & Empire Strategy Game for Teens 12+ (30 What-If Scenarios, Survival Life Hacks, 5-Tier Vault) + Separate Parent NLP Family Coach.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#060B16",
+  "theme_color": "#060B16",
+  "categories": ["education", "games", "lifestyle"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Teen Tactical Board (30 Missions)",
+      "short_name": "Tactical Board",
+      "description": "Play English What-If Chess-Strategy Scenarios",
+      "url": "./?world=teen&tab=tactical",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Survival & Life Hacks (+$550 VC)",
+      "short_name": "Life Hacks",
+      "description": "Execute real-world independence hacks for high VC",
+      "url": "./?world=teen&tab=hacks",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Parent NLP Coach Hub (Bố Mẹ)",
+      "short_name": "Parent Coach",
+      "description": "Open separate Parent NLP Roleplay & Goal Analytics",
+      "url": "./?world=parent",
+      "icons": [{ "src": "./icons/parent-shortcut-96.png", "sizes": "96x96", "type": "image/png" }]
+    }
+  ]
+}
